@@ -1,0 +1,55 @@
+
+body{
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+h1{
+    margin: 40px;
+    font-size: 50px;
+}
+.main-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* border: 1px solid red; */
+    height: 400px;
+    width: 90%;
+    font-weight: 90%;
+}
+a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    margin: 40px;
+    position: relative;
+    /* border: 1px solid red; */
+    width: 90%;
+}
+.btn{
+    position: absolute;
+    color: black;
+    background-color: white;
+    border: 2px solid rgb(0, 76, 112);
+    padding: 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    width: 90%;
+    transition: 0.2s ease-in-out;
+}
+.btn:hover{
+    color: white;
+    background-color: rgb(0, 76, 112);
+    transform: translateY(-4px);
+    cursor: default;
+    box-shadow: 0px 8px 10px rgba(0, 0, 0, 0.445);
+}
+.copy{
+    color: grey;
+}

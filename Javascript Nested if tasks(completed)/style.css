@@ -1,0 +1,43 @@
+root{
+    
+}
+body{
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.main-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    height: 180px;
+    max-height: 300px;
+}
+a{
+    text-decoration: none;
+}
+.btn{
+    color: black;
+    background-color: white;
+    border: 2px solid rgb(199, 101, 59);
+    padding: 20px;
+    margin: 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.2s ease-in-out;
+}
+.btn:hover{
+    color: white;
+    background-color: rgb(199, 101, 59);
+    transform: translateY(12px);
+    cursor: default;
+    box-shadow: 0px 8px 10px rgba(0, 0, 0, 0.445);
+}
+.copy{
+    color: grey;
+}
